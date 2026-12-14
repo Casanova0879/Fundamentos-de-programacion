@@ -1,15 +1,10 @@
-package 2ºT;
-
 public class bucles {
-    public class CuentaAtras {
     public static void main(String[] args) {
-        int segundos = 3;
-        while (segundos > 0) {
-            System.out.println(segundos);
-            segundos--;
-        }
+        int segundos = 0;
+        do {
+    System.out.println(segundos);
+    segundos--;
+} while (segundos > 0);
         System.out.println("Inicio");
     }
-}
-    
 }
